@@ -5,10 +5,10 @@
 #   brew install --cask ./modeldive.rb
 
 cask "modeldive" do
-  version "0.3.10"
-  sha256 "f4f19253d046e71a89ae8c287ddf8fa37be1fbe0de8963e4f11b4837c8ac1fdb"
+  version "0.3.11"
+  sha256 "8c9e34f3ee267dcb5bbc60a205f2b9cb9e7875adc497612b7b9d06f1e94512dc"
 
-  url "https://github.com/AbdullahAfifyKhalil/ModelDive/releases/download/v0.3.10/ModelDive-0.3.10-macos-universal.dmg"
+  url "https://github.com/AbdullahAfifyKhalil/ModelDive/releases/download/v0.3.11/ModelDive-0.3.11-macos-universal.dmg"
   name "ModelDive"
   desc "Zero-dependency native AI model inspector, interpretability lab, and local runtime"
   homepage "https://github.com/AbdullahAfifyKhalil/ModelDive"
